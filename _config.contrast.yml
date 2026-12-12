@@ -1,4 +1,4 @@
-style: index
+style: frame
 navigation:
   - { title: Archive, archive: true }
   - { title: About, url: /about/ }
