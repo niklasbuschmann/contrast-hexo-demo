@@ -23,12 +23,6 @@ Open [the local demo](http://localhost:4000/contrast-hexo-demo/). Run `npm run b
 
 The npm alias `hexo-theme-contrast` lets Hexo discover `contrast-hexo` with `theme: contrast`. To update within version 2, run `npm update hexo-theme-contrast`, rebuild and commit the updated lockfile.
 
-## GitHub Pages
-
-Use a repository named `contrast-hexo-demo` under `niklasbuschmann`, or change `url` in `_config.yml` to match your deployment.
-
-Under **Settings → Pages → Build and deployment**, set **Source** to **GitHub Actions**. The included workflow builds and deploys each push to `main`. If you enabled Pages after pushing, use **Actions → Deploy Hexo → Run workflow** on `main`.
-
 ## License
 
 [Unlicense](UNLICENSE.txt). The typewriter illustration comes from the [Contrast example](https://github.com/niklasbuschmann/contrast-hexo/tree/main/example).
