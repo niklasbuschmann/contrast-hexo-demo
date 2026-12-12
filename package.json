@@ -1,0 +1,16 @@
+{
+  "name": "contrast-hexo-demo",
+  "private": true,
+  "scripts": {
+    "dev": "hexo server",
+    "build": "hexo generate",
+    "clean": "hexo clean"
+  },
+  "hexo": { "version": "8.1.2" },
+  "engines": { "node": ">=22.23.4" },
+  "dependencies": {
+    "hexo": "^8.1.2",
+    "hexo-server": "^3.0.0",
+    "hexo-theme-contrast": "npm:contrast-hexo@^2.0.0"
+  }
+}

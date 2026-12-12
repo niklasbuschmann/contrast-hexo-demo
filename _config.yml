@@ -1,0 +1,10 @@
+title: Contrast
+description: A minimal blog theme for Hexo.
+author: Niklas Buschmann
+language: en
+timezone: UTC
+url: https://niklasbuschmann.github.io/contrast-hexo-demo/
+permalink: blog/:title/
+archive_dir: blog
+updated_option: date
+theme: contrast

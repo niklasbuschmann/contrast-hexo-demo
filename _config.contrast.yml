@@ -1,0 +1,9 @@
+style: index
+navigation:
+  - { title: Archive, archive: true }
+  - { title: About, url: /about/ }
+external:
+  - { title: Toggle color scheme, action: toggle }
+  - { title: GitHub, icon: github, url: https://github.com/niklasbuschmann/contrast-hexo }
+  - { title: Subscribe, icon: rss, url: /rss.xml }
+  - { title: Search posts, action: search }
