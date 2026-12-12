@@ -1,8 +1,6 @@
 # Contrast for Hexo
 
-[Demo](https://niklasbuschmann.github.io/contrast-hexo-demo/) · [Theme](https://github.com/niklasbuschmann/contrast-hexo) · [npm](https://www.npmjs.com/package/contrast-hexo)
-
-A small Hexo 8 blog with three posts, an archive, local search, KaTeX, full-text RSS and Atom feeds, and a sitemap.
+This starter builds the [live demo](https://niklasbuschmann.github.io/contrast-hexo-demo/). It installs [Contrast](https://github.com/niklasbuschmann/contrast-hexo) from [npm](https://www.npmjs.com/package/contrast-hexo) under the name `hexo-theme-contrast`.
 
 ## Run locally
 
@@ -13,16 +11,20 @@ npm ci
 npm run dev
 ```
 
-Open [the local demo](http://localhost:4000/contrast-hexo-demo/). Run `npm run build` to generate the site in `public/`.
+Open [the local demo](http://localhost:4000/contrast-hexo-demo/) and edit [the welcome post](source/_posts/welcome.md).
 
 ## Customize
 
-- Set the title, author and full site URL in `_config.yml`. Hexo derives the base path from the URL.
-- Edit the menus and choose `index`, `frame` or `minimal` in `_config.contrast.yml`.
-- Write in `source/_posts/`, edit `source/about/index.md` and keep images in `source/assets/`.
+- Set the title, author and full site URL in [\_config.yml](_config.yml). Hexo derives the base path from the URL.
+- Edit the menus and choose `index`, `frame` or `minimal` in [\_config.contrast.yml](_config.contrast.yml).
+- Replace the [posts](source/_posts/) and [About page](source/about/index.md). Keep images in [source/assets/](source/assets/).
 
-The npm alias `hexo-theme-contrast` lets Hexo discover `contrast-hexo` with `theme: contrast`. To update within version 2, run `npm update hexo-theme-contrast`, rebuild and commit the updated lockfile.
+Run `npm update hexo-theme-contrast` to update the theme and commit the updated lockfile.
 
-## License
+## Deploy
 
-[Unlicense](UNLICENSE.txt). The typewriter illustration comes from the [Contrast example](https://github.com/niklasbuschmann/contrast-hexo/tree/main/example).
+For GitHub Pages, set `url` to your Pages URL, including any repository path. In your repository, select **Settings → Pages → GitHub Actions**. Run [Deploy Hexo](.github/workflows/pages.yml) from the **Actions** tab or push to `main`.
+
+For other static hosts, run `npm run build` and publish `public/`.
+
+[Unlicense](UNLICENSE.txt). The [typewriter illustration](source/assets/typewriter.svg) comes from [Contrast 2.2.0](https://github.com/niklasbuschmann/contrast-hexo/blob/v2.2.0/example/source/assets/about.svg).
